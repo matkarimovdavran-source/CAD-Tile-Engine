@@ -1,0 +1,5 @@
+{
+  "name": "CAD-Tile-Engine",
+  "description": "A high-precision CAD engine for interior design and tile calculation, featuring wall snapping, room detection, and arc wall support.",
+  "requestFramePermissions": []
+}
